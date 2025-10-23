@@ -1,0 +1,7 @@
+{
+  "name": "Identificador de Plantas AI",
+  "description": "Una aplicación web moderna que utiliza la IA de Gemini para identificar plantas a partir de imágenes. Los usuarios pueden subir una foto o tomar una nueva con su cámara para recibir instantáneamente el nombre de la planta, una descripción y sus propiedades de cuidado.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
